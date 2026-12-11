@@ -16,7 +16,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     slug: "prix-cargo-chine-senegal-pourquoi-ils-changent",
     title: "Prix du cargo Chine Sénégal : pourquoi ils augmentent et d'où viennent les retards",
     description:
-      "Prix cargo Chine Sénégal en hausse ? Haute saison, fin d'année, carburant, compagnies maritimes : on vous explique pourquoi les tarifs changent, d'où viennent les retards (météo en mer, ports saturés) et comment anticiper.",
+      "Prix cargo Chine Sénégal en hausse ? Haute saison, fin d'année, carburant, hausses des compagnies maritimes : on vous explique pourquoi les tarifs changent, d'où viennent les retards (météo en mer, ports saturés) et comment anticiper.",
     date: "2026-12-11",
     intro:
       "« Le mois dernier c'était moins cher, pourquoi le prix a encore augmenté ? » « Pourquoi mon colis n'est toujours pas arrivé ? » Ce sont deux des questions que l'on entend le plus souvent au Sénégal quand on parle de cargo avec la Chine. La frustration est compréhensible. Pourtant, ces hausses et ces retards ont presque toujours des causes précises, qui ne dépendent pas du transitaire. Voici, sans langue de bois, ce qui fait bouger les prix et les délais, et ce que vous pouvez faire pour ne pas les subir.",
@@ -24,8 +24,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       {
         heading: "Le prix du cargo n'est pas fixé une fois pour toutes",
         paragraphs: [
-          "Un transitaire ou un cargo ne possède pas les bateaux. Pour envoyer vos marchandises de Chine vers Dakar, il réserve de la place auprès des compagnies maritimes, directement ou par l'intermédiaire de groupeurs (on les appelle NVOCC : des sociétés qui achètent de la place dans les conteneurs et la revendent).",
-          "Quand la compagnie maritime augmente ses tarifs, toute la chaîne suit : le groupeur, puis le transitaire, puis le client. C'est pour cela qu'un prix donné un mois peut ne plus être valable le mois suivant. Ce n'est pas un caprice du cargo : c'est le prix du transport lui-même qui a changé.",
+          "Le prix du transport entre la Chine et Dakar dépend en grande partie des tarifs fixés par les compagnies maritimes. Quand elles augmentent leurs prix, le coût d'expédition augmente pour tout le monde, et le tarif payé par le client suit forcément.",
+          "C'est pour cela qu'un prix donné un mois peut ne plus être valable le mois suivant. Ce n'est pas un caprice du cargo : c'est le prix du transport lui-même qui a changé.",
         ],
       },
       {
