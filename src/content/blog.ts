@@ -8,9 +8,81 @@ export type BlogArticle = {
   date: string; // AAAA-MM-JJ
   intro: string;
   sections: BlogSection[];
+  related?: string[]; // slugs d'autres articles affichés dans « À lire aussi »
 };
 
 export const BLOG_ARTICLES: BlogArticle[] = [
+  {
+    slug: "prix-cargo-chine-senegal-pourquoi-ils-changent",
+    title: "Prix du cargo Chine Sénégal : pourquoi ils augmentent et d'où viennent les retards",
+    description:
+      "Prix cargo Chine Sénégal en hausse ? Haute saison, fin d'année, carburant, compagnies maritimes : on vous explique pourquoi les tarifs changent, d'où viennent les retards (météo en mer, ports saturés) et comment anticiper.",
+    date: "2026-12-11",
+    intro:
+      "« Le mois dernier c'était moins cher, pourquoi le prix a encore augmenté ? » « Pourquoi mon colis n'est toujours pas arrivé ? » Ce sont deux des questions que l'on entend le plus souvent au Sénégal quand on parle de cargo avec la Chine. La frustration est compréhensible. Pourtant, ces hausses et ces retards ont presque toujours des causes précises, qui ne dépendent pas du transitaire. Voici, sans langue de bois, ce qui fait bouger les prix et les délais, et ce que vous pouvez faire pour ne pas les subir.",
+    sections: [
+      {
+        heading: "Le prix du cargo n'est pas fixé une fois pour toutes",
+        paragraphs: [
+          "Un transitaire ou un cargo ne possède pas les bateaux. Pour envoyer vos marchandises de Chine vers Dakar, il réserve de la place auprès des compagnies maritimes, directement ou par l'intermédiaire de groupeurs (on les appelle NVOCC : des sociétés qui achètent de la place dans les conteneurs et la revendent).",
+          "Quand la compagnie maritime augmente ses tarifs, toute la chaîne suit : le groupeur, puis le transitaire, puis le client. C'est pour cela qu'un prix donné un mois peut ne plus être valable le mois suivant. Ce n'est pas un caprice du cargo : c'est le prix du transport lui-même qui a changé.",
+        ],
+      },
+      {
+        heading: "Cause n° 1 : la haute saison et la fin d'année",
+        paragraphs: [
+          "Comme pour les billets d'avion pendant les vacances, le prix du fret monte quand tout le monde veut expédier en même temps. Les périodes de forte demande, en particulier la fin d'année, voient les commerçants du monde entier remplir leurs stocks avant les fêtes. Les bateaux sont pleins, la place devient rare, et les compagnies maritimes augmentent leurs tarifs.",
+          "Il faut aussi penser au Nouvel An chinois : avant ces congés, les usines et les entrepôts en Chine tournent au maximum pour tout expédier, puis l'activité ralentit pendant plusieurs semaines. Avant et après cette période, la demande et les délais sont souvent plus tendus.",
+          "Au Sénégal, ces pics tombent souvent au moment où vous avez le plus besoin de marchandise : fêtes de fin d'année, Tabaski, Korité, rentrée scolaire.",
+        ],
+      },
+      {
+        heading: "Cause n° 2 : le carburant et la situation économique",
+        paragraphs: [
+          "Un porte-conteneurs consomme énormément de carburant. Quand le prix du pétrole monte, à cause de la situation économique mondiale, de tensions politiques ou de crises, les compagnies maritimes répercutent cette hausse sur leurs tarifs, souvent sous forme de surcharge carburant.",
+          "D'autres éléments peuvent aussi peser sur le coût final : les variations de taux de change, les frais portuaires ou les changements de règles douanières. Le transitaire n'a la main sur aucun de ces facteurs.",
+        ],
+      },
+      {
+        heading: "Pourquoi un envoi peut prendre du retard",
+        paragraphs: [
+          "Même une fois le bateau parti, un envoi peut arriver plus tard que prévu. Les deux causes principales :",
+        ],
+        list: [
+          "Les intempéries en mer : tempêtes, typhons en mer de Chine, mauvaise météo sur la route maritime. Pour la sécurité de l'équipage et de la cargaison, un bateau peut ralentir, changer d'itinéraire ou attendre au port avant de repartir.",
+          "La congestion des ports : quand trop de bateaux arrivent en même temps, ils doivent attendre leur tour pour être déchargés. Cela peut arriver dans les grands ports d'escale sur la route comme au port de Dakar à l'arrivée, surtout en haute saison.",
+          "Le dédouanement : un dossier incomplet ou une facture qui ne correspond pas à la marchandise peut bloquer un conteneur plusieurs jours à l'arrivée.",
+        ],
+      },
+      {
+        heading: "Le cas particulier du groupage",
+        paragraphs: [
+          "En groupage maritime, votre marchandise voyage dans un conteneur partagé avec d'autres clients. Ce conteneur ne part que lorsqu'il est plein. En période calme, il peut falloir plus de temps pour le remplir ; et le délai maritime annoncé (40 à 60 jours) ne commence qu'au départ du bateau.",
+          "Nous expliquons ce point en détail dans notre article « Cargo Chine Sénégal : pourquoi votre colis met parfois 5 mois au lieu de 2 ».",
+        ],
+      },
+      {
+        heading: "Comment payer moins et attendre moins : nos conseils",
+        paragraphs: ["Vous ne pouvez pas contrôler la météo ni le prix du pétrole, mais vous pouvez vous organiser :"],
+        list: [
+          "Commandez tôt : pour les fêtes de fin d'année, la Tabaski ou la Korité, expédiez bien avant la haute saison, quand la place est disponible et les tarifs plus stables.",
+          "Évitez d'expédier à la dernière minute avant le Nouvel An chinois.",
+          "Choisissez le bon mode de transport : aérien express (1 à 3 jours) ou aérien normal (7 à 10 jours) pour l'urgent, groupage maritime pour réduire le coût, conteneur complet pour les gros volumes.",
+          "Demandez un devis à jour au moment d'expédier, et faites-vous expliquer ce qu'il comprend.",
+          "Préparez des documents propres (facture, liste de colisage) pour éviter les blocages à la douane.",
+          "Exigez un suivi : départ du bateau, arrivée à Dakar, dédouanement.",
+        ],
+      },
+      {
+        heading: "Chez Union Transit, on vous prévient avant",
+        paragraphs: [
+          "Nous ne pouvons pas empêcher une tempête ou une hausse décidée par une compagnie maritime. Ce que nous pouvons faire, c'est vous le dire clairement et à temps : nous vous prévenons quand une période de forte demande approche, nous vous conseillons le mode de transport adapté à votre budget et à votre urgence, et nous vous tenons informé à chaque étape, avec un point d'avancement tous les 15 jours pour les envois maritimes.",
+          "Vous avez un envoi à préparer ? Demandez votre devis : réponse sous 48 h, sur WhatsApp ou via notre formulaire.",
+        ],
+      },
+    ],
+    related: ["cargo-chine-senegal-delais-groupage", "choisir-un-transitaire-chine-senegal-fiable"],
+  },
   {
     slug: "cargo-chine-senegal-delais-groupage",
     title: "Cargo Chine Sénégal : pourquoi votre colis met parfois 5 mois au lieu de 2",
@@ -75,6 +147,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
         ],
       },
     ],
+    related: ["prix-cargo-chine-senegal-pourquoi-ils-changent"],
   },
   {
     slug: "choisir-un-transitaire-chine-senegal-fiable",

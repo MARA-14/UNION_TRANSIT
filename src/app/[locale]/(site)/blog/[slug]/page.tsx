@@ -132,6 +132,29 @@ export default async function BlogArticlePage({
         </div>
       </article>
 
+      {article.related && article.related.length > 0 && (
+        <section className="pb-10">
+          <div className="container-page max-w-3xl mx-auto">
+            <h2 className="font-heading text-xl font-bold text-navy">À lire aussi</h2>
+            <ul className="mt-5 grid gap-3">
+              {article.related
+                .map((slug) => getArticle(slug))
+                .filter((a): a is NonNullable<typeof a> => Boolean(a))
+                .map((a) => (
+                  <li key={a.slug}>
+                    <Link
+                      href={{ pathname: "/blog/[slug]", params: { slug: a.slug } }}
+                      className="block rounded-lg border border-navy/10 px-4 py-3 text-navy hover:bg-navy/5"
+                    >
+                      {a.title} →
+                    </Link>
+                  </li>
+                ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
       <section className="pb-14">
         <div className="container-page max-w-3xl mx-auto">
           <h2 className="font-heading text-xl font-bold text-navy">{tc("relatedTitle")}</h2>
