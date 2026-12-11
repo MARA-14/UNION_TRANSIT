@@ -19,7 +19,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       "Prix cargo Chine Sénégal en hausse ? Votre transitaire Chine Dakar explique pourquoi les tarifs changent (haute saison, carburant, compagnies maritimes), d'où viennent les retards et comment anticiper.",
     date: "2026-12-11",
     intro:
-      "« Le mois dernier c'était moins cher, pourquoi le prix a encore augmenté ? » « Pourquoi mon colis n'est toujours pas arrivé ? » Ce sont deux des questions que l'on entend le plus souvent au Sénégal quand on parle de cargo avec la Chine. La frustration est compréhensible. Pourtant, ces hausses et ces retards ont presque toujours des causes précises, qui ne dépendent pas de votre transitaire Chine Sénégal. Voici, sans langue de bois, ce qui fait bouger les prix et les délais, et ce que vous pouvez faire pour ne pas les subir.",
+      "« Le mois dernier c'était moins cher, pourquoi le prix a encore augmenté ? » « Pourquoi mon colis n'est toujours pas arrivé ? » Ce sont deux des questions que l'on entend le plus souvent au Sénégal quand on parle de cargo Chine Dakar. La frustration est compréhensible. Pourtant, ces hausses et ces retards ont presque toujours des causes précises, qui ne dépendent pas de votre transitaire Chine Sénégal. Voici, sans langue de bois, ce qui fait bouger les prix et les délais, et ce que vous pouvez faire pour ne pas les subir.",
     sections: [
       {
         heading: "Le prix du cargo n'est pas fixé une fois pour toutes",
@@ -77,7 +77,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
         heading: "Chez Union Transit, on vous prévient avant",
         paragraphs: [
           "Nous ne pouvons pas empêcher une tempête ou une hausse décidée par une compagnie maritime. En tant que transitaire Chine Sénégal, ce que nous pouvons faire, c'est vous le dire clairement et à temps : nous vous prévenons quand une période de forte demande approche, nous vous conseillons le mode de transport adapté à votre budget et à votre urgence, et nous vous tenons informé à chaque étape, avec un point d'avancement tous les 15 jours pour les envois maritimes.",
-          "Vous avez un envoi à préparer entre la Chine et Dakar ? Demandez votre devis : réponse sous 48 h, sur WhatsApp ou via notre formulaire.",
+          "Vous avez un cargo Chine Dakar à préparer ? Demandez votre devis : réponse sous 48 h, sur WhatsApp ou via notre formulaire.",
         ],
       },
     ],
