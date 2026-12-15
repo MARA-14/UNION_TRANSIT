@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { getPathname } from "@/i18n/navigation";
 import { routing, type StaticPathnames } from "@/i18n/routing";
-import { SITE_ADDRESS_HQ, SITE_EMAIL, SITE_FACEBOOK, SITE_TIKTOK } from "@/lib/contact";
+import { SITE_ADDRESS_DAKAR, SITE_ADDRESS_HQ, SITE_EMAIL, SITE_FACEBOOK, SITE_TIKTOK } from "@/lib/contact";
 import { WHATSAPP_CN, WHATSAPP_SN } from "@/lib/whatsapp";
 
 // Domaine de production : sert aux URLs canoniques, au sitemap et aux balises hreflang.
@@ -99,6 +99,18 @@ export function organizationJsonLd(locale: string) {
       { "@type": "Country", name: "Senegal" },
       { "@type": "Country", name: "China" },
     ],
+    department: {
+      "@type": "LocalBusiness",
+      name: "Union Transit — bureau de Dakar",
+      parentOrganization: { "@id": `${SITE_URL}/#organization` },
+      telephone: `+${WHATSAPP_SN}`,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: SITE_ADDRESS_DAKAR.split(", Dakar")[0],
+        addressLocality: "Dakar",
+        addressCountry: "SN",
+      },
+    },
     contactPoint: [
       {
         "@type": "ContactPoint",
@@ -124,6 +136,7 @@ export function organizationJsonLd(locale: string) {
       "Sourcing en Chine",
       "Transitaire Chine Sénégal",
       "Paiement de fournisseurs chinois",
+      "Dédouanement au Sénégal",
       "Contrôle qualité en Chine",
     ],
     slogan: "Le cargo associé de votre business.",

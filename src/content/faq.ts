@@ -1,7 +1,7 @@
 // Questions fréquentes (page /fr/questions-frequentes et fichier /llms.txt).
 // Règle : réponses courtes, autonomes et vraies. Aucun prix ni chiffre qui ne figure pas déjà sur le site.
 // Chaque réponse doit se comprendre seule, car les moteurs de recherche et les assistants IA la citent souvent hors contexte.
-import { SITE_ADDRESS_HQ, SITE_EMAIL } from "@/lib/contact";
+import { SITE_ADDRESS_DAKAR, SITE_ADDRESS_HQ, SITE_EMAIL } from "@/lib/contact";
 import { WHATSAPP_CN, WHATSAPP_SN, formatWhatsAppDisplay } from "@/lib/whatsapp";
 
 export type FaqItem = { q: string; a: string };
@@ -17,7 +17,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "Où se trouve Union Transit ?",
-        a: `Le siège social d'Union Transit se trouve au Sénégal : ${SITE_ADDRESS_HQ}. L'entreprise dispose aussi d'une équipe et d'un bureau en Chine, qui réceptionnent les marchandises à Guangzhou et à Yiwu.`,
+        a: `Le siège social d'Union Transit se trouve au Sénégal : ${SITE_ADDRESS_HQ}. Union Transit a aussi un bureau à Dakar (${SITE_ADDRESS_DAKAR}), ainsi qu'une équipe et un bureau en Chine, qui réceptionnent les marchandises à Guangzhou et à Yiwu.`,
       },
       {
         q: "Pour qui travaille Union Transit ?",
@@ -56,6 +56,10 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         q: "Comment obtenir un devis chez Union Transit ?",
         a: "Décrivez votre marchandise (nature, poids, dimensions ou volume) via le formulaire de devis du site ou sur WhatsApp. Un conseiller répond avec un prix clair et un délai précis sous 48 h maximum.",
+      },
+      {
+        q: "Le dédouanement au Sénégal est-il compris dans le prix ?",
+        a: "C'est au choix du client. Union Transit peut s'occuper du dédouanement au Sénégal et l'inclure dans le devis, ou faire un prix sans douane si vous préférez gérer le dédouanement vous-même. Précisez votre choix dans la demande de devis.",
       },
       {
         q: "Comment est facturé le groupage maritime ?",
