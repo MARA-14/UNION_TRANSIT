@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { getPathname } from "@/i18n/navigation";
 import { routing, type StaticPathnames } from "@/i18n/routing";
-import { SITE_ADDRESS_HQ, SITE_EMAIL, SITE_FACEBOOK, SITE_TIKTOK } from "@/lib/contact";
+import { SITE_ADDRESS_DAKAR, SITE_ADDRESS_HQ, SITE_EMAIL, SITE_FACEBOOK, SITE_TIKTOK } from "@/lib/contact";
 import { WHATSAPP_CN, WHATSAPP_SN } from "@/lib/whatsapp";
 
 // Domaine de production : sert aux URLs canoniques, au sitemap et aux balises hreflang.
@@ -22,6 +22,7 @@ export const INDEXED_PAGES: { href: StaticPathnames; priority: number }[] = [
   { href: "/achat-sourcing-chine", priority: 0.8 },
   { href: "/ecommerce-chine-senegal", priority: 0.8 },
   { href: "/blog", priority: 0.7 },
+  { href: "/faq", priority: 0.8 },
   { href: "/contact", priority: 0.8 },
   { href: "/about", priority: 0.7 },
   { href: "/tracking", priority: 0.5 },
@@ -72,8 +73,11 @@ export async function pageMetadata(
 export function organizationJsonLd(locale: string) {
   const description =
     "Transitaire et cargo entre la Chine (Guangzhou, Yiwu) et le Sénégal (Dakar) : fret aérien express et normal, groupage maritime, conteneur complet, sourcing, contrôle qualité et paiement des fournisseurs.";
-  return {
-    "@context": "https://schema.org",
+  const service = (name: string, href: StaticPathnames) => ({
+    "@type": "Offer",
+    itemOffered: { "@type": "Service", name, url: absoluteUrl(href, locale) },
+  });
+  const organization = {
     "@type": ["Organization", "LocalBusiness"],
     "@id": `${SITE_URL}/#organization`,
     name: "Union Transit",
@@ -95,6 +99,18 @@ export function organizationJsonLd(locale: string) {
       { "@type": "Country", name: "Senegal" },
       { "@type": "Country", name: "China" },
     ],
+    department: {
+      "@type": "LocalBusiness",
+      name: "Union Transit — bureau de Dakar",
+      parentOrganization: { "@id": `${SITE_URL}/#organization` },
+      telephone: `+${WHATSAPP_SN}`,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: SITE_ADDRESS_DAKAR.split(", Dakar")[0],
+        addressLocality: "Dakar",
+        addressCountry: "SN",
+      },
+    },
     contactPoint: [
       {
         "@type": "ContactPoint",
@@ -118,6 +134,33 @@ export function organizationJsonLd(locale: string) {
       "Groupage conteneur LCL",
       "Conteneur complet FCL",
       "Sourcing en Chine",
+      "Transitaire Chine Sénégal",
+      "Paiement de fournisseurs chinois",
+      "Dédouanement au Sénégal",
+      "Contrôle qualité en Chine",
     ],
+    slogan: "Le cargo associé de votre business.",
+    knowsLanguage: ["fr", "en", "wo", "zh"],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Services Chine → Sénégal",
+      itemListElement: [
+        service("Cargo Chine Sénégal", "/cargo-chine-senegal"),
+        service("Fret aérien Chine Dakar (express 1 à 3 jours, normal 7 à 10 jours)", "/fret-aerien-chine-dakar"),
+        service("Groupage maritime Chine Dakar (LCL)", "/groupage-maritime-chine-dakar"),
+        service("Conteneur complet Chine Dakar 20 et 40 pieds (FCL)", "/conteneur-chine-dakar"),
+        service("Sourcing, achat et paiement de fournisseurs en Chine", "/achat-sourcing-chine"),
+        service("Import pour e-commerce depuis la Chine", "/ecommerce-chine-senegal"),
+      ],
+    },
   };
+  const website = {
+    "@type": "WebSite",
+    "@id": `${SITE_URL}/#website`,
+    url: SITE_URL,
+    name: "Union Transit",
+    inLanguage: "fr",
+    publisher: { "@id": `${SITE_URL}/#organization` },
+  };
+  return { "@context": "https://schema.org", "@graph": [organization, website] };
 }

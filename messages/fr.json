@@ -11,7 +11,8 @@
     "contact": "Contact",
     "quote": "Demander un devis",
     "trackCta": "Suivre ma marchandise",
-    "blog": "Blog"
+    "blog": "Blog",
+    "faq": "FAQ"
   },
   "footer": {
     "navTitle": "Liens rapides",
@@ -1007,5 +1008,13 @@
       }
     },
     "note": "Indiquez votre choix lors de votre demande de devis."
+  },
+  "faqPage": {
+    "meta": {
+      "title": "FAQ cargo Chine Sénégal : délais, prix, paiement | Union Transit",
+      "description": "Réponses claires sur le cargo Chine Sénégal : délais avion (1 à 3 jours en express) et bateau, devis sous 48 h, paiement des fournisseurs chinois, regroupement de colis, suivi."
+    },
+    "title": "Questions fréquentes sur le cargo Chine Sénégal",
+    "subtitle": "Les réponses courtes aux questions que l'on nous pose le plus souvent. Une autre question ? Écrivez-nous sur WhatsApp."
   }
 }
