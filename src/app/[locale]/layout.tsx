@@ -5,7 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { spaceGrotesk, ibmPlexSans } from "@/lib/fonts";
-import { GOOGLE_SITE_VERIFICATION, SITE_URL, organizationJsonLd } from "@/lib/seo";
+import { BING_SITE_VERIFICATION, GOOGLE_SITE_VERIFICATION, SITE_URL, organizationJsonLd } from "@/lib/seo";
 import "../globals.css";
 
 export function generateStaticParams() {
@@ -22,7 +22,10 @@ export async function generateMetadata({
 
   return {
     metadataBase: new URL(SITE_URL),
-    verification: { google: GOOGLE_SITE_VERIFICATION },
+    verification: {
+      google: GOOGLE_SITE_VERIFICATION,
+      other: { "msvalidate.01": BING_SITE_VERIFICATION },
+    },
     title: {
       default: t("title"),
       template: "%s",

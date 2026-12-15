@@ -11,6 +11,9 @@ export const SITE_URL = "https://uniontransitgroup.com";
 // Code fourni par Google Search Console (méthode « Balise HTML »).
 export const GOOGLE_SITE_VERIFICATION = "SKJ6TaFiJp--4gKigOlHpF6hID_e6z9pZKZvxIG7X7Y";
 
+// Code fourni par Bing Webmaster Tools (méthode « Balise Meta » : msvalidate.01).
+export const BING_SITE_VERIFICATION = "F7785E37DE035B3DC98C30849F3B2016";
+
 // Pages publiques à faire indexer (réclamation, CGU, confidentialité restent indexables mais en priorité basse).
 export const INDEXED_PAGES: { href: StaticPathnames; priority: number }[] = [
   { href: "/", priority: 1 },
