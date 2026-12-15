@@ -55,6 +55,9 @@ export default function Footer() {
             <Link href="/blog" className="text-white/80 hover:text-white">
               {t("nav.blog")}
             </Link>
+            <Link href="/faq" className="text-white/80 hover:text-white">
+              {t("nav.faq")}
+            </Link>
             <Link href="/contact" className="text-white/80 hover:text-white">
               {t("nav.contact")}
             </Link>

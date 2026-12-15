@@ -21,6 +21,7 @@ export const routing = defineRouting({
     "/achat-sourcing-chine": "/achat-sourcing-chine",
     "/ecommerce-chine-senegal": "/ecommerce-chine-senegal",
     "/blog": "/blog",
+    "/faq": "/questions-frequentes",
     "/blog/[slug]": "/blog/[slug]",
     "/coming-soon": "/bientot-disponible",
   },
